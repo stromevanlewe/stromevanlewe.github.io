@@ -419,6 +419,10 @@ footer{background:var(--ink-2);color:#c3b8aa}
     if(b.prayer) return `<div class="gebed">“${fmt(b.prayer)}”</div>`;
     if(b.refs) return `<ul class="verwys">${b.refs.map(r=>`<li><b>${esc(r.ref)}</b>${r.note?' — '+esc(r.note):''}</li>`).join('')}</ul>`;
     if(b.field) return `<div class="veld${b.short?' kort':''}"><label for="${id(b.field)}">${esc(b.label)}:</label><input id="${id(b.field)}" data-k="${id(b.field)}" autocomplete="off">${b.suffix?`<span>${esc(b.suffix)}</span>`:''}</div>`;
+    if(b.h3) return `<h3 class="sub">${fmt(b.h3)}</h3>`;
+    if(b.ul) return `<ul class="kolle">${b.ul.map(l=>`<li>${fmt(l)}</li>`).join('')}</ul>`;
+    if(b.fill!=null){ let k=0; const parts=b.fill.split('___');
+      return `<p class="invulreel">${parts.map((p,j)=>fmt(p)+(j<parts.length-1?`<input class="inl" data-k="${id('f'+(b.i)+'-'+(k++))}" aria-label="Fill in" autocomplete="off">`:'')).join('')}</p>`; }
     if(b.textarea) return `<div class="ta"><label for="${id(b.textarea)}">${esc(b.label)}</label><textarea id="${id(b.textarea)}" data-k="${id(b.textarea)}" rows="${b.rows||3}"></textarea><div class="plyne" data-vir="${id(b.textarea)}">${'<div></div>'.repeat(b.rows||3)}</div></div>`;
     return '';
   }
@@ -426,10 +430,14 @@ footer{background:var(--ink-2);color:#c3b8aa}
   function teken(d){
     return `<article class="dag">
       <div class="drukkop">${esc(m.title)} · Strome van Lewe</div>
+      ${(d.intro||[]).map(s=>`<div class="blok inleiding">${s.heading?`<h2>${esc(s.heading)}</h2>`:''}${s.blocks.map(b=>blok(b,d.n)).join('')}</div>`).join('')}
       <p class="eyebrow">Day ${d.n}${m.planned?` of ${m.planned}`:''}</p>
       <h1>${fmt(d.title)}</h1>
       ${d.scripture?`<div class="kernvers"><div class="ref">Key Scripture — ${esc(d.scripture.ref)}</div><blockquote>“${esc(d.scripture.text)}”</blockquote></div>`:''}
-      ${d.sections.map(s=>`<div class="blok ${styl[s.style]||''}"><h2>${esc(s.heading)}</h2>${s.blocks.map(b=>blok(b,d.n)).join('')}</div>`).join('')}
+      ${(()=>{let f=0; d.sections.forEach(s=>s.blocks.forEach(b=>{if(b.fill!=null)b.i=f++})); return '';})()}
+      ${d.sections.map(s=>`<div class="blok ${styl[s.style]||''}">${s.heading?`<h2>${esc(s.heading)}</h2>`:''}${s.blocks.map(b=>blok(b,d.n)).join('')}</div>`).join('')}
+      ${m.author&&m.author.name?`<p class="erkenning">The Secret Place · written by ${esc(m.author.name)}, ${esc(m.author.church)}.</p>`:''}
+      <div class="blok notas">${blok({textarea:'notes',label:'My notes for today',rows:5},d.n)}</div>
     </article>`;
   }
   const laai=n=>fetch(`days/${pad(n)}.json`,{cache:'no-cache'}).then(r=>r.json());

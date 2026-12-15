@@ -317,7 +317,7 @@ footer{background:var(--ink-2);color:#c3b8aa}
  <p class="vordering" id="vordering"></p>
  <h2>The days</h2>
  <ul class="dae" id="lys"></ul>
- <p class="erkenning" id="erkenning"></p>
+ <div id="erkenning"></div>
 </div>
 
 </main>
@@ -425,19 +425,30 @@ footer{background:var(--ink-2);color:#c3b8aa}
   document.getElementById('titel').textContent=m.title;
   document.getElementById('sub').textContent=m.subtitle||'';
   document.getElementById('intro').textContent=m.intro||'';
-  if(m.author) document.getElementById('erkenning').textContent='Written by '+m.author+'.';
+  if(m.author&&m.author.name){
+    const a=m.author, e=document.getElementById('erkenning');
+    e.className='outeur';
+    e.innerHTML=`${a.photo?`<img src="${a.photo}" alt="">`:''}<div><span class="merkie2">Written by</span><b></b><p></p>${a.url?`<a href="${a.url}" target="_blank" rel="noopener">Visit their church on Four12 &rarr;</a>`:''}</div>`;
+    e.querySelector('b').textContent=a.name;
+    e.querySelector('p').textContent=`${a.church}${a.place?', '+a.place:''} — part of the Four12 family of churches.`;
+  }
   const klaar=new Set(kry('done')||[]), laaste=kry('last'), lys=document.getElementById('lys');
+  const maxN=Math.max(...m.days.map(d=>d.n));
+  for(let k=1;k<maxN;k++) if(!m.days.some(d=>d.n===k)) m.days.push({n:k,gap:true});
+  m.days.sort((a,b)=>a.n-b.n);
   m.days.forEach(d=>{
+    if(d.gap){const li=document.createElement('li');li.className='binnekort';li.textContent=`Day ${d.n} coming soon.`;lys.appendChild(li);return;}
     const li=document.createElement('li'); if(klaar.has(d.n)) li.className='klaar';
     li.innerHTML=`<a href="dag.html?d=${d.n}"><span class="nr">Day ${d.n}</span><span class="t"></span><span class="reg">✓</span></a>`;
     li.querySelector('.t').textContent=d.title; lys.appendChild(li);
   });
-  if(m.planned>m.days.length){
+  if(m.planned>maxN){
     const li=document.createElement('li'); li.className='binnekort';
-    li.textContent=`Days ${m.days.length+1}–${m.planned} coming soon.`; lys.appendChild(li);
+    li.textContent=`Days ${maxN+1}–${m.planned} coming soon.`; lys.appendChild(li);
   }
-  if(laaste && m.days.some(d=>d.n===laaste)){
-    const vlg=klaar.has(laaste)&&m.days.some(d=>d.n===laaste+1)?laaste+1:laaste;
+  if(laaste && m.days.some(d=>d.n===laaste&&!d.gap)){
+    const real=m.days.filter(d=>!d.gap).map(d=>d.n), nx=real.find(x=>x>laaste);
+    const vlg=klaar.has(laaste)&&nx?nx:laaste;
     const g=document.getElementById('gaan'); g.href='dag.html?d='+vlg; g.textContent='Continue at Day '+vlg;
     document.getElementById('weer').hidden=false;
   }

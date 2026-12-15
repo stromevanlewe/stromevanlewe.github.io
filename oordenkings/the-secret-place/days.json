@@ -1,10 +1,175 @@
 {
-  "title": "The Secret Place",
-  "subtitle": "A daily journey into a personal, living relationship with God",
-  "author": "",
-  "planned": 52,
-  "intro": "One short devotional a day: a Scripture, a thought, some reading and a simple response. Start whenever you like, go at your own pace, and come back tomorrow.",
-  "days": [
-    { "n": 1, "title": "The Secret of Saying “Yes”", "pdf": "pdf/day-01.pdf" }
-  ]
+ "title": "The Secret Place",
+ "subtitle": "A daily journey into a personal, living relationship with God",
+ "author": {
+  "name": "Danie van Niekerk",
+  "church": "Bethlehem Christian Centre",
+  "place": "Bethlehem",
+  "url": "https://four12global.com/partners/bethlehem-christian-centre/",
+  "photo": "outeur.jpg"
+ },
+ "planned": 52,
+ "intro": "One short devotional a day: a Scripture, a thought, some reading and a simple response. Start whenever you like, go at your own pace, and come back tomorrow.",
+ "days": [
+  {
+   "n": 1,
+   "title": "The Secret of Saying “Yes”",
+   "pdf": "pdf/day-01.pdf"
+  },
+  {
+   "n": 2,
+   "title": "The Secret of the Shut Door",
+   "pdf": "pdf/day-02.pdf"
+  },
+  {
+   "n": 3,
+   "title": "The Secret of Listening",
+   "pdf": "pdf/day-03.pdf"
+  },
+  {
+   "n": 4,
+   "title": "The Secret of Radical Obedience",
+   "pdf": "pdf/day-04.pdf"
+  },
+  {
+   "n": 5,
+   "title": "The Secret of Rapid Repentance",
+   "pdf": "pdf/day-05.pdf"
+  },
+  {
+   "n": 6,
+   "title": "The Secret of Sowing",
+   "pdf": "pdf/day-06.pdf"
+  },
+  {
+   "n": 7,
+   "title": "The Secret of Refuge",
+   "pdf": "pdf/day-07.pdf"
+  },
+  {
+   "n": 8,
+   "title": "The Secret of Decision Making",
+   "pdf": "pdf/day-08.pdf"
+  },
+  {
+   "n": 9,
+   "title": "The Secret of No Plan B",
+   "pdf": "pdf/day-09.pdf"
+  },
+  {
+   "n": 10,
+   "title": "The Secret of Burning",
+   "pdf": "pdf/day-10.pdf"
+  },
+  {
+   "n": 11,
+   "title": "The Secret of Violence",
+   "pdf": "pdf/day-11.pdf"
+  },
+  {
+   "n": 12,
+   "title": "The Secret of Humility",
+   "pdf": "pdf/day-12.pdf"
+  },
+  {
+   "n": 13,
+   "title": "The Secret of Intercession",
+   "pdf": "pdf/day-13.pdf"
+  },
+  {
+   "n": 15,
+   "title": "The Secret of Radiation Therapy",
+   "pdf": "pdf/day-15.pdf"
+  },
+  {
+   "n": 16,
+   "title": "The Secret of Time",
+   "pdf": "pdf/day-16.pdf"
+  },
+  {
+   "n": 17,
+   "title": "The Secret of Retreats",
+   "pdf": "pdf/day-17.pdf"
+  },
+  {
+   "n": 18,
+   "title": "The Secret of Journaling",
+   "pdf": "pdf/day-18.pdf"
+  },
+  {
+   "n": 19,
+   "title": "The Secret of Meditating",
+   "pdf": "pdf/day-19.pdf"
+  },
+  {
+   "n": 20,
+   "title": "The Secret of Simultaneous Reading",
+   "pdf": "pdf/day-20.pdf"
+  },
+  {
+   "n": 21,
+   "title": "The Secret of Praying the Scriptures",
+   "pdf": "pdf/day-21.pdf"
+  },
+  {
+   "n": 22,
+   "title": "The Secret of Finishing",
+   "pdf": "pdf/day-22.pdf"
+  },
+  {
+   "n": 23,
+   "title": "The Secret of the Morning",
+   "pdf": "pdf/day-23.pdf"
+  },
+  {
+   "n": 24,
+   "title": "The Secret of Getting Dressed",
+   "pdf": "pdf/day-24.pdf"
+  },
+  {
+   "n": 25,
+   "title": "The Secret of Self-Denial",
+   "pdf": "pdf/day-25.pdf"
+  },
+  {
+   "n": 26,
+   "title": "The Secret of Boredom",
+   "pdf": "pdf/day-26.pdf"
+  },
+  {
+   "n": 27,
+   "title": "The Secret of Feeling Attractive to God",
+   "pdf": "pdf/day-27.pdf"
+  },
+  {
+   "n": 28,
+   "title": "The Secret of Desperation",
+   "pdf": "pdf/day-28.pdf"
+  },
+  {
+   "n": 29,
+   "title": "The Secret of Manna Gathering",
+   "pdf": "pdf/day-29.pdf"
+  },
+  {
+   "n": 30,
+   "title": "The Secret of Enduring",
+   "pdf": "pdf/day-30.pdf"
+  },
+  {
+   "n": 31,
+   "title": "The Secret of Confinement",
+   "pdf": "pdf/day-31.pdf"
+  },
+  {
+   "n": 32,
+   "title": "The Secret of Waiting",
+   "pdf": "pdf/day-32.pdf"
+  },
+  {
+   "n": 33,
+   "title": "The Secret of Tears",
+   "pdf": "pdf/day-33.pdf"
+  }
+ ]
 }
