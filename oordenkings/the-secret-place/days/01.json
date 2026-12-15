@@ -1,0 +1,69 @@
+{
+  "n": 1,
+  "title": "The Secret of Saying “Yes”",
+  "scripture": {
+    "ref": "Psalm 91:1",
+    "text": "He who dwells in the secret place of the Most High shall abide under the shadow of the Almighty."
+  },
+  "sections": [
+    {
+      "heading": "Devotional Thought",
+      "blocks": [
+        { "p": "Everything begins with an invitation." },
+        { "p": "The God who created the universe invites you into a personal, living relationship with Him. Not merely to know about Him. Not merely to attend church, serve, sing, give, or believe the right things. **He invites you to know Him.**" },
+        { "p": "The secret place begins when we respond to that invitation with one simple word: **YES.**" },
+        { "lines": ["Yes, Lord, I will come.", "Yes, I will make room for You.", "Yes, I will seek You.", "Yes, I will meet with You tomorrow—and the day after that."] },
+        { "p": "One of the greatest dangers to our relationship with God isn't necessarily rebellion. It is **distraction**. Life becomes crowded with good things until we have little room left for the One who matters most. Jesus said:" },
+        { "quote": "But seek first the kingdom of God…", "ref": "Matthew 6:33" },
+        { "p": "Notice the word **first**. God doesn't want to become another item squeezed onto an already overcrowded schedule. He wants our hearts. And relationships require time." },
+        { "p": "The goal of these next 52 days isn't simply to complete a challenge. It is to develop a life with God. The opening emphasis of our source is exactly this: say “Yes!” to a daily pursuit of Jesus and cultivate a personal, intimate, living relationship with God." }
+      ]
+    },
+    {
+      "heading": "The Big Idea",
+      "style": "bigidea",
+      "blocks": [
+        { "p": "Before the secret place becomes a habit, it must become a decision." }
+      ]
+    },
+    {
+      "heading": "Today’s Reading",
+      "blocks": [
+        { "refs": [
+          { "ref": "Psalm 91:1–4", "note": "The invitation to dwell" },
+          { "ref": "Matthew 6:25–34", "note": "Seek first His Kingdom" },
+          { "ref": "James 4:8", "note": "Draw near to God" }
+        ] },
+        { "p": "Don’t rush. As you read, underline or write down **one phrase that particularly speaks to you**." },
+        { "textarea": "phrase", "label": "The phrase that spoke to me", "rows": 2 }
+      ]
+    },
+    {
+      "heading": "Response 1 — Make the Appointment",
+      "blocks": [
+        { "p": "Don’t merely *hope* that you’ll find time tomorrow. Decide now." },
+        { "field": "place", "label": "My place" },
+        { "field": "time", "label": "My time" },
+        { "field": "minutes", "label": "My starting commitment", "suffix": "minutes", "short": true },
+        { "p": "Think of this as an appointment rather than something you’ll do if you happen to have time." }
+      ]
+    },
+    {
+      "heading": "Response 2 — Give God Your Yes",
+      "blocks": [
+        { "p": "Take a moment and tell God in your own words:" },
+        { "prayer": "Lord, for the next 52 days I am saying yes to meeting with You. More than completing a challenge, I want to know You." },
+        { "p": "Write down **why** you are beginning this journey." },
+        { "textarea": "why", "label": "Why I am beginning", "rows": 4 }
+      ]
+    },
+    {
+      "heading": "Today’s Challenge",
+      "style": "challenge",
+      "blocks": [
+        { "p": "**Give God your YES before tomorrow gives you an excuse.**" },
+        { "p": "Send a message to a friend telling them about your choice." }
+      ]
+    }
+  ]
+}

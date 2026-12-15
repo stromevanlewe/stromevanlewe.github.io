@@ -1,0 +1,10 @@
+{
+  "title": "The Secret Place",
+  "subtitle": "A daily journey into a personal, living relationship with God",
+  "author": "",
+  "planned": 52,
+  "intro": "One short devotional a day: a Scripture, a thought, some reading and a simple response. Start whenever you like, go at your own pace, and come back tomorrow.",
+  "days": [
+    { "n": 1, "title": "The Secret of Saying “Yes”", "pdf": "pdf/day-01.pdf" }
+  ]
+}
